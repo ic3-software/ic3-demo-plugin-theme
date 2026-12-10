@@ -582,6 +582,13 @@ export function themeComponents(theme: Theme): Components {
                             borderBottom: 'none',
                         }
                     },
+                },
+                {
+                    props: {variant: "BandedRows"},
+                    defaultProps: {
+                        styleHeaderColor: {path: "black"},
+                        styleRowBandColor: {path: "grey100"},
+                    },
                 }
             ],
         },
@@ -611,6 +618,13 @@ export function themeComponents(theme: Theme): Components {
                         [`& .${PivotTableClasses.leftHeaderCell}`]: {
                             borderBottomWidth: 0,
                         }
+                    },
+                },
+                {
+                    props: {variant: "BandedRows"},
+                    defaultProps: {
+                        styleHeaderColor: {path: "black"},
+                        styleRowBandColor: {path: "grey100"},
                     },
                 }
             ],

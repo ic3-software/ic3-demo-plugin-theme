@@ -99,5 +99,3 @@ that is explaining how to deploy the plugin.
 
 See this [page](https://github.com/ic3-software/ic3-reporting-api/blob/main/doc/Overview.md)
 for a detailed documentation of the dev. kit.
-
-_
